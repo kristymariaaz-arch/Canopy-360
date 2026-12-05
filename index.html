@@ -20,21 +20,21 @@
       },
       scenes: {
         scene1: {
-          title: 'Vue depuis les gradins',
+          title: 'Au bord du court',
           panorama: '360_1.jpg',
-          pitch: -5, yaw: 0, hfov: 110,
+          pitch: 2, yaw: 0, hfov: 110,
           hotSpots: [
-            { pitch: -12, yaw: 0, type: 'scene', sceneId: 'scene2',
-              targetPitch: 0, targetYaw: 0, text: 'Descendre au bord du bassin' }
+            { pitch: -18, yaw: -163, type: 'scene', sceneId: 'scene2',
+              targetPitch: -8, targetYaw: -5, text: 'Monter dans les gradins' }
           ]
         },
         scene2: {
-          title: 'Au bord du bassin',
+          title: 'Vue depuis les gradins',
           panorama: '360_2.jpg',
-          pitch: 5, yaw: 0, hfov: 110,
+          pitch: -8, yaw: -5, hfov: 110,
           hotSpots: [
-            { pitch: -10, yaw: 180, type: 'scene', sceneId: 'scene1',
-              targetPitch: -5, targetYaw: 0, text: 'Remonter dans les gradins' }
+            { pitch: -13, yaw: -7, type: 'scene', sceneId: 'scene1',
+              targetPitch: 2, targetYaw: 0, text: 'Descendre sur le court' }
           ]
         }
       }
